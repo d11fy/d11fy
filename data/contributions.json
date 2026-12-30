@@ -2,10 +2,10 @@
   "username": "d11fy",
   "period": [
     "2025-12-28",
-    "2026-12-29"
+    "2026-12-30"
   ],
   "stats": {
-    "total": 1092,
+    "total": 1093,
     "active_days": 129,
     "longest_streak": 27,
     "current_streak": 1
@@ -1844,7 +1844,12 @@
     {
       "date": "2026-12-29",
       "level": 1,
-      "count": 2
+      "count": 3
+    },
+    {
+      "date": "2026-12-30",
+      "level": 0,
+      "count": 0
     }
   ]
 }
